@@ -1,0 +1,29 @@
+# Compiled binaries and objects
+*.o
+*.obj
+*.a
+*.so
+*.dylib
+*.dll
+*.exe
+*.out
+
+# macOS debug symbols
+*.dSYM/
+
+# Common C/C++ build dirs
+build/
+dist/
+
+# VS Code settings (keep tasks, ignore local settings if needed)
+# .vscode/
+
+# OS junk
+.DS_Store
+*.log
+*.tmp
+*~
+
+# Project-specific generated files
+/test
+/test.dSYM/
